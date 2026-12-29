@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyaaf2 للغة APL
 
 مكتبة aaf2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aaf2`.
